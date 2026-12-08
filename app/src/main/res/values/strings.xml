@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeVolume</string>
+    <string name="usage">画面左端をダブルタップし、上下にスワイプして音量を変更します。</string>
+
+    <string name="label_enabled">EdgeVolume を有効にする</string>
+    <string name="label_status">動作状態</string>
+    <string name="status_running">動作中</string>
+    <string name="status_stopped">停止中</string>
+    <string name="status_no_permission">停止中（オーバーレイ権限がありません）</string>
+
+    <string name="label_permission">オーバーレイ権限</string>
+    <string name="permission_granted">許可済み</string>
+    <string name="permission_denied">未許可</string>
+    <string name="button_permission">権限設定を開く</string>
+
+    <string name="label_bar_width">音量バーの横幅</string>
+    <string name="label_bar_height">音量バーの高さ</string>
+    <string name="size_value_dp">%1$d dp</string>
+    <string name="bar_height_hint">高さを大きくするほど細かく調整できます</string>
+
+    <string name="toast_need_permission">「他のアプリの上に重ねて表示」を許可してください</string>
+
+    <string name="notification_channel_name">EdgeVolume 常駐</string>
+    <string name="notification_title">EdgeVolume 動作中</string>
+    <string name="notification_text">画面左端をダブルタップ→上下スワイプで音量調整</string>
+</resources>
